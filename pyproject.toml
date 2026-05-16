@@ -1,0 +1,13 @@
+[project]
+name = "ipl_prototype"
+version = "0.1.0"
+description = "Prototype language implementation to address JavaScript flaws"
+requires-python = ">=3.11"
+authors = [
+  {name = "Your Name"},
+]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra -q"
+testpaths = ["tests"]
